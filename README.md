@@ -1342,3 +1342,11 @@ graph TD
 </div>
 
 ---
+
+## How to Run  
+
+To run Java files in this repo:  
+```bash  
+javac FileName.java  
+java FileName  
+```
